@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://johnbaristow2-lgtm.github.io/gate-and-gutter/sitemap.xml
